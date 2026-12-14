@@ -1,0 +1,18 @@
+Mapped unique nonconflicting pairs: 285 of 10800 raw rows
+{
+  "RGCN": {
+    "AUROC": 0.7954545454545455,
+    "AUPRC_AP": 0.9337545212654096,
+    "F1": 0.8533333333333334
+  },
+  "local_path_logistic_control": {
+    "AUROC": 0.6221590909090908,
+    "AUPRC_AP": 0.8378231489336854,
+    "F1": 0.8378378378378378
+  },
+  "local_embedding_ablation": {
+    "AUROC": 0.6818181818181818,
+    "AUPRC_AP": 0.851176241222143,
+    "F1": 0.8533333333333334
+  }
+}

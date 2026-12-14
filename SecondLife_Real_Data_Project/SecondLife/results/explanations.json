@@ -1,0 +1,209 @@
+[
+  {
+    "drug": "Tolmetin",
+    "disease": "rheumatoid arthritis",
+    "score": 0.8933010697364807,
+    "path": {
+      "node_ids": [
+        372,
+        11428,
+        1668
+      ],
+      "nodes": [
+        "Tolmetin",
+        "CXCL8",
+        "rheumatoid arthritis"
+      ],
+      "relations": [
+        "CbG",
+        "DaG"
+      ]
+    },
+    "score_without_path": 0.8988456130027771,
+    "delta": -0.005544543266296387
+  },
+  {
+    "drug": "Tolmetin",
+    "disease": "rheumatoid arthritis",
+    "score": 0.8933010697364807,
+    "path": {
+      "node_ids": [
+        372,
+        12763,
+        1668
+      ],
+      "nodes": [
+        "Tolmetin",
+        "MPO",
+        "rheumatoid arthritis"
+      ],
+      "relations": [
+        "CbG",
+        "DaG"
+      ]
+    },
+    "score_without_path": 0.8905215859413147,
+    "delta": 0.0027794837951660156
+  },
+  {
+    "drug": "Norepinephrine",
+    "disease": "asthma",
+    "score": 0.8929958939552307,
+    "path": {
+      "node_ids": [
+        249,
+        6418,
+        1633
+      ],
+      "nodes": [
+        "Norepinephrine",
+        "ADRB2",
+        "asthma"
+      ],
+      "relations": [
+        "CbG",
+        "DaG"
+      ]
+    },
+    "score_without_path": 0.8919399976730347,
+    "delta": 0.001055896282196045
+  },
+  {
+    "drug": "Tiaprofenic acid",
+    "disease": "rheumatoid arthritis",
+    "score": 0.8826076984405518,
+    "path": {
+      "node_ids": [
+        1250,
+        16104,
+        1668
+      ],
+      "nodes": [
+        "Tiaprofenic acid",
+        "PTGS2",
+        "rheumatoid arthritis"
+      ],
+      "relations": [
+        "CbG|CuG",
+        "DaG"
+      ]
+    },
+    "score_without_path": 0.856066882610321,
+    "delta": 0.026540815830230713
+  },
+  {
+    "drug": "Tiaprofenic acid",
+    "disease": "rheumatoid arthritis",
+    "score": 0.8826076984405518,
+    "path": {
+      "node_ids": [
+        1250,
+        18396,
+        1668
+      ],
+      "nodes": [
+        "Tiaprofenic acid",
+        "C5",
+        "rheumatoid arthritis"
+      ],
+      "relations": [
+        "CuG",
+        "DaG"
+      ]
+    },
+    "score_without_path": 0.8856956958770752,
+    "delta": -0.0030879974365234375
+  },
+  {
+    "drug": "Triamcinolone",
+    "disease": "rheumatoid arthritis",
+    "score": 0.8701825141906738,
+    "path": {
+      "node_ids": [
+        484,
+        7895,
+        1668
+      ],
+      "nodes": [
+        "Triamcinolone",
+        "FKBP5",
+        "rheumatoid arthritis"
+      ],
+      "relations": [
+        "CuG",
+        "DaG"
+      ]
+    },
+    "score_without_path": 0.8703935742378235,
+    "delta": -0.0002110600471496582
+  },
+  {
+    "drug": "Triamcinolone",
+    "disease": "rheumatoid arthritis",
+    "score": 0.8701825141906738,
+    "path": {
+      "node_ids": [
+        484,
+        10318,
+        1668
+      ],
+      "nodes": [
+        "Triamcinolone",
+        "NR3C1",
+        "rheumatoid arthritis"
+      ],
+      "relations": [
+        "CbG",
+        "DaG"
+      ]
+    },
+    "score_without_path": 0.8685094714164734,
+    "delta": 0.0016730427742004395
+  },
+  {
+    "drug": "Betamethasone",
+    "disease": "rheumatoid arthritis",
+    "score": 0.860568106174469,
+    "path": {
+      "node_ids": [
+        318,
+        1990,
+        1668
+      ],
+      "nodes": [
+        "Betamethasone",
+        "SH2B3",
+        "rheumatoid arthritis"
+      ],
+      "relations": [
+        "CdG",
+        "DaG"
+      ]
+    },
+    "score_without_path": 0.8604996204376221,
+    "delta": 6.848573684692383e-05
+  },
+  {
+    "drug": "Betamethasone",
+    "disease": "rheumatoid arthritis",
+    "score": 0.860568106174469,
+    "path": {
+      "node_ids": [
+        318,
+        2704,
+        1668
+      ],
+      "nodes": [
+        "Betamethasone",
+        "CDK6",
+        "rheumatoid arthritis"
+      ],
+      "relations": [
+        "CuG",
+        "DaG"
+      ]
+    },
+    "score_without_path": 0.8608886003494263,
+    "delta": -0.0003204941749572754
+  }
+]

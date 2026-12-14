@@ -1,0 +1,18 @@
+{
+  "RGCN": {
+    "AUROC": 0.4074074074074074,
+    "AUPRC_AP": 0.3722273097273098,
+    "F1": 0.5714285714285714
+  },
+  "local_path_logistic_control": {
+    "AUROC": 0.5,
+    "AUPRC_AP": 0.4,
+    "F1": 0.5714285714285714
+  },
+  "local_embedding_ablation": {
+    "AUROC": 0.35185185185185186,
+    "AUPRC_AP": 0.38778998778998774,
+    "F1": 0.5714285714285714
+  }
+}
+Synthetic pipeline smoke test passed; no scientific results produced.
